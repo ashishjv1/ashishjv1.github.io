@@ -6,8 +6,7 @@ A single-file personal homepage. Everything lives in `index.html` — no build s
 
 Open `index.html` and look for the `EDIT` / `[bracketed]` / `YOUR_...` markers:
 
-- **Header** — your name, tagline, and photo. The photo always loads `avatar.png`; to
-  change it, just save a new square image over `avatar.png` (same name) — no code changes.
+- **Header** — your name, tagline, and an initials monogram (`.avatar.monogram`, no photo).
 - **About** — the two intro paragraphs (plain text, no photos).
 - **About** — the two intro paragraphs.
 - **About** — the two intro paragraphs.
@@ -31,18 +30,6 @@ Everything else (About, Publications, styling) is left untouched.
 Note: descriptions come straight from the feeds, so they read however your post/video
 summaries are written. Publications are intentionally **not** automated — Google Scholar
 has no API and blocks scraping, and you'll want manual control of author order and venues.
-
-## Updating your CV
-
-The **CV** button always points to `cv.pdf`. To publish a new version, just save your
-updated PDF over the existing `cv.pdf` (same filename) and push it — no code changes:
-
-```sh
-# replace cv.pdf in this folder, then:
-git add cv.pdf
-git commit -m "Update CV"
-git push
-```
 
 Colors live in the `:root` block in the `<style>` tag (light + dark mode auto-switch).
 

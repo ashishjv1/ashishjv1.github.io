@@ -85,6 +85,12 @@
       background: var(--accent-soft);
       box-shadow: 0 0 0 1px var(--border), var(--shadow);
     }
+    .avatar.monogram {
+      display: flex; align-items: center; justify-content: center;
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600; font-size: 2.7rem; letter-spacing: 0.02em;
+      color: var(--accent); user-select: none;
+    }
     h1 {
       font-family: "Newsreader", Georgia, serif;
       font-weight: 600; font-size: 2.3rem;
@@ -108,8 +114,6 @@
     .btn.github:hover   { color: var(--c-github); }
     .btn.x:hover        { color: var(--c-x); }
     .btn.email:hover    { color: var(--accent); }
-    .btn.cv:hover       { color: var(--accent); }
-    .btn .ic-cv         { fill: var(--accent); }
     .btn .ic-youtube  { fill: var(--c-youtube); }
     .btn .ic-scholar  { fill: var(--c-scholar); }
     .btn .ic-substack { fill: var(--c-substack); }
@@ -244,6 +248,7 @@
       .wrap { padding: 44px 20px 72px; }
       header { gap: 18px; }
       .avatar { width: 88px; height: 88px; }
+      .avatar.monogram { font-size: 2.05rem; }
       h1 { font-size: 1.8rem; }
       .video-grid { grid-template-columns: 1fr; }
       .work-grid { grid-template-columns: 1fr; }
@@ -256,12 +261,10 @@
   <div class="wrap">
 
     <!-- ============================================================
-         HEADER  —  replace name, tagline, photo (avatar.png)
+         HEADER  -  name, tagline, initials monogram (no photo)
          ============================================================ -->
     <header>
-      <!-- Photo: always loads avatar.png. To update, just replace avatar.png in this folder — no code changes. -->
-      <img class="avatar" src="avatar.png" alt="Portrait of Ashish Jha"
-           onerror="this.style.visibility='hidden'" />
+      <div class="avatar monogram" aria-hidden="true">AJ</div>
       <div>
         <h1>Ashish Jha</h1>
         <p class="tagline">ML engineer · inference &amp; model optimization · researcher · writer</p>
@@ -282,11 +285,6 @@
       <a class="btn x" href="https://x.com/jha_ashish23342" target="_blank" rel="noopener">
         <svg class="ic-x" viewBox="0 0 24 24"><path d="M18.2 2H21l-6.4 7.3L22 22h-5.9l-4.6-6-5.3 6H2.3l6.9-7.8L2 2h6l4.2 5.5L18.2 2zm-2 18h1.6L7.9 3.7H6.2L16.2 20z"/></svg>
         X
-      </a>
-      <!-- CV: always links to cv.pdf. To update, just replace cv.pdf in this folder — no code changes. -->
-      <a class="btn cv" href="cv.pdf" target="_blank" rel="noopener">
-        <svg class="ic-cv" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 13h8v1.5H8V13zm0 3.5h8V18H8v-1.5zM8 9.5h4V11H8V9.5z"/></svg>
-        CV
       </a>
     </div>
 
